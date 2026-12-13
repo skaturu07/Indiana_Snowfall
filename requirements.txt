@@ -1,0 +1,7 @@
+pandas
+numpy
+xarray
+matplotlib
+requests
+pytest
+jupyterlab
