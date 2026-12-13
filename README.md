@@ -8,9 +8,13 @@ The project examines the snowfall patterns in Indiana over the years using Pytho
 **Dataset and Source**: The project uses the NOAA Global Historical Climatology Network Daily dataset. The dataset has daily weather observations that are collected from the different weather stations. They calculates the annual snowflal totals and the frequency of days with snowfall. 
 
 Source: https://www.ncei.noaa.gov/products/land-based-station/global-historical-climatology-network-daily
+
 Study Region: Indiana, US
+
 Time period: 1990-2025
+
 Variables: Daily snowfall (SNOW)
+
 Stations: Four selected Indiana weather stations 
 
  
@@ -21,6 +25,7 @@ The project uses Python and the libraries pandas, xarray, NumPy, pytest, and Mat
 Install the required libraries using: 
 
 pip install -r requirements.txt
+
 
 **Running the Analysis**:
 
