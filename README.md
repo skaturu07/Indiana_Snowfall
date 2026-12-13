@@ -1,4 +1,4 @@
-Snowfall Patterns in Indiana
+## Snowfall Patterns in Indiana
 
 **Project Overview**:
 The project examines the snowfall patterns in Indiana over the years using Python and xarray. It observes the changes in the annual snowfall totals and the frequency of snowy days over the 36 years. The goal is to identify the patterns in snowfall over the four selected Indiana weather stations and understand the snowfall varaitions over the time. 
